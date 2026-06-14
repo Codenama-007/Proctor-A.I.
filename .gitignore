@@ -1,0 +1,7 @@
+src/
+training/
+videos/
+output/
+venv/
+yolov8n.pt
+face_database.joblib
