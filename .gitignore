@@ -3,5 +3,6 @@ training/
 videos/
 output/
 venv/
+images/
 yolov8n.pt
 face_database.joblib
